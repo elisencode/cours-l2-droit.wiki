@@ -5,6 +5,19 @@
 
 ---
 
+## Le résumé
+
+* **Définition et sources des obligations :** L'obligation est un lien de droit unissant un créancier et un débiteur. Elle peut résulter d'un acte juridique, d'un fait juridique ou de la loi.
+* **Réformes et application dans le temps :** Le droit des contrats et des obligations a fait l'objet d'une réécriture par l'ordonnance du 10 février 2016, ratifiée en 2018. Par principe de non-rétroactivité, les contrats restent soumis à la loi en vigueur au moment de leur conclusion, sous réserve de certaines exceptions.
+* **Typologie des obligations :** Les obligations se distinguent selon leur objet (somme d'argent ou prestation en nature) ainsi que leur intensité, qui oppose les obligations de moyens aux obligations de résultat.
+* **Définition et classification des contrats :** Le contrat est un accord de volontés destiné à créer, modifier, transmettre ou éteindre des obligations. Il repose sur le principe du consensualisme et se classe selon diverses catégories (synallagmatique ou unilatéral, à titre onéreux ou gratuit, instantané ou successif, de gré à gré ou d'adhésion).
+* **Conditions de formation du contrat :** L'article 1128 du Code civil conditionne la validité d'un contrat à trois éléments cumulatifs : le consentement des parties, leur capacité de contracter, ainsi qu'un contenu licite et certain.
+* **Intégrité et vices du consentement :** Le consentement se forme par la rencontre d'une offre et d'une acceptation. Il doit être libre et éclairé, l'existence d'un vice (erreur, dol ou violence) entraînant la nullité du contrat.
+* **Devoir précontractuel d'information :** Consacré par la réforme de 2016, ce devoir oblige les parties à communiquer les informations déterminantes avant la signature. Son manquement engage la responsabilité délictuelle et peut fonder l'annulation du contrat.
+* **Capacité, représentation et contenu :** La capacité est la règle, mais la loi aménage des régimes de protection pour les incapables d'exercice et encadre les mécanismes de représentation. Enfin, l'objet de la prestation doit être possible, déterminé ou déterminable, et licite, la notion de cause ayant été supprimée en 2016.
+
+---
+
 ## 📑 Sommaire des fiches de cours (CM)
 
 ### Introduction générale & Théorie du contrat
