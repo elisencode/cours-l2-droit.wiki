@@ -1,6 +1,6 @@
 # Droit commercial — Semestre 4
 
-* **Volume :** 33h CM (4 ECTS + 2 ECTS si TD optionnel)
+* **Volume :** 33h CM (4 ECTS + 2 ECTS si TD optionnel)[cite: 12]
 
 ---
 
@@ -17,7 +17,7 @@
 - [ ] **Thème 4 : Le régime des baux commerciaux**
   - Champ d'application du statut protecteur (décret de 1953 / C. com.)
   - Durée, loyer et droit au renouvellement (la « propriété commerciale »)
-  - Refus de renouvellement et indemnité d'éviction[cite: 15]
+  - Refus de renouvellement et indemnité d'éviction
 - [ ] **Thème 5 : Droit de la concurrence et de la distribution**
   - Concurrence déloyale (dénigrement, désorganisation, confusion, parasitisme) et clauses de non-concurrence
   - Pratiques restrictives de concurrence et ententes/abus de position dominante
